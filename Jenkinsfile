@@ -8,11 +8,4 @@ pipeline {
             }
         }
     }
-    post {
-        always {
-            mail to: '461413469@qq.com',
-             subject: "Success Pipeline: ${currentBuild.fullDisplayName}",
-             body: "EveryThing is OK with ${env.BUILD_URL}"
-        }
-    }
 }
