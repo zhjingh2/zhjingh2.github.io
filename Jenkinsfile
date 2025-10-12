@@ -5,6 +5,7 @@ pipeline {
             steps {
                 sh 'python --version'
 		sh 'python --help'
+		sh 'python --help'
             }
         }
     }
